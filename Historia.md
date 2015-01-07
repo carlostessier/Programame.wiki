@@ -1,4 +1,4 @@
-El concurso de programación mundial más famoso es[International Collegiate Programming Contest](http://icpc.baylor.edu/) para estudiantes universitarios.
+El concurso de programación mundial más famoso es [International Collegiate Programming Contest](http://icpc.baylor.edu/) para estudiantes universitarios.
 
 España participa en el regional Southwestern Europe Regional Contest, que engloba también a Portugal, Francia e Italia, entre otros países.
 
