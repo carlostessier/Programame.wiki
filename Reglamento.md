@@ -12,3 +12,32 @@ Los participantes podrán utilizar como material de consulta un **dossier** real
 No se permiten móviles, portátiles, Internet etc.
 
 Cada equipo tendrá un **único PC**, por lo que es indispensable la máxima de John Johnson _"First solve the problem; then, write the code"_
+
+## Envío de soluciones
+
+
+La prueba se realizará en un entorno de red. La red sólo se utilizará para enviar las soluciones y consultar el ranking del concurso.
+
+Las soluciones a los problemas serán enviadas electrónicamente para ser juzgadas.
+
+Cada envío se calificará con uno de los siguientes veredictos:
+
+* ACCEPTED La solución ha sido considerada correcta y se acepta.
+* RUN ERROR La solución ha sufrido algún problema durante su ejecución y se ha anulado
+* WRONG ANSWER La solución ha generado una salida inválida con respecto a la especificación del problema
+* TIME LIMIT La solución se ha mantenido durante demasiado tiempo en ejecución y ha sido abortada
+* COMPILATION ERROR La solución enviada no ha compilado.
+
+## Ganador
+
+El ganador es el equipo que resuelve correctamente más problemas.
+
+En caso de empate, ganará el equipo que menos tiempo acumulado haya necesitado para sus envíos correctos.
+
+Para calcular el tiempo acumulado por cada equipo se suma el tiempo transcurrido desde el inicio del concurso hasta el instante de cada envío aceptado.
+
+Por cada envío que haya sido rechazado se añade una penalización extra de 20 minutos.
+
+Esta penalización sólo se acumulará en los problemas que hayan sido resueltos finalmente.
+
+![](https://docs.google.com/drawings/d/15YSyMzyKDdVRBknS4Tt--5VgsHoCZOOMdHWIyXJ4xX4/edit?usp=sharing)
