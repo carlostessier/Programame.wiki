@@ -1,3 +1,5 @@
+![](http://www.programa-me.com/files/logo.png)
+
 [Historia](https://github.com/carlostessier/Programame/wiki/Historia)
 
 [Reglamento](https://github.com/carlostessier/Programame/wiki/Reglamento)
