@@ -40,4 +40,4 @@ Por cada envío que haya sido rechazado se añade una penalización extra de 20 
 
 Esta penalización sólo se acumulará en los problemas que hayan sido resueltos finalmente.
 
-![](https://docs.google.com/drawings/d/15YSyMzyKDdVRBknS4Tt--5VgsHoCZOOMdHWIyXJ4xX4/edit?usp=sharing)
+![](https://docs.google.com/drawings/d/15YSyMzyKDdVRBknS4Tt--5VgsHoCZOOMdHWIyXJ4xX4/pub?w=960&amp;h=720")
