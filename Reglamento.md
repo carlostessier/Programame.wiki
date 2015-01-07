@@ -1,3 +1,5 @@
+# Reglamento
+
 Inscripción por equipos, uno por centro con un máximo de **tres componentes**. 
 
 Hay 16 plazas para Madrid
@@ -15,7 +17,6 @@ Cada equipo tendrá un **único PC**, por lo que es indispensable la máxima de 
 
 ## Envío de soluciones
 
-
 La prueba se realizará en un entorno de red. La red sólo se utilizará para enviar las soluciones y consultar el ranking del concurso.
 
 Las soluciones a los problemas serán enviadas electrónicamente para ser juzgadas.
@@ -27,6 +28,9 @@ Cada envío se calificará con uno de los siguientes veredictos:
 * WRONG ANSWER La solución ha generado una salida inválida con respecto a la especificación del problema
 * TIME LIMIT La solución se ha mantenido durante demasiado tiempo en ejecución y ha sido abortada
 * COMPILATION ERROR La solución enviada no ha compilado.
+
+![](https://docs.google.com/drawings/d/15YSyMzyKDdVRBknS4Tt--5VgsHoCZOOMdHWIyXJ4xX4/pub?w=960&amp;h=720")
+
 
 ## Ganador
 
@@ -40,4 +44,3 @@ Por cada envío que haya sido rechazado se añade una penalización extra de 20 
 
 Esta penalización sólo se acumulará en los problemas que hayan sido resueltos finalmente.
 
-![](https://docs.google.com/drawings/d/15YSyMzyKDdVRBknS4Tt--5VgsHoCZOOMdHWIyXJ4xX4/pub?w=960&amp;h=720")
