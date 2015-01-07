@@ -4,10 +4,10 @@
 
 [Lugar y fechas](https://github.com/carlostessier/Programame/wiki/LugarFechas)
 
-Desarrollo del concurso
+[Desarrollo del concurso](https://github.com/carlostessier/Programame/wiki/Desarrollo-del-concurso)
 
-¿Porqué participar? 
+[¿Porqué participar?] (https://github.com/carlostessier/Programame/wiki/%C2%BFPor-qu%C3%A9-participar%3F)
 
-Vídeos 
+[Vídeos](https://github.com/carlostessier/Programame/wiki/Videos)
 
-Para practicar
+[Para practicar](https://github.com/carlostessier/Programame/wiki/Para-practicar)
