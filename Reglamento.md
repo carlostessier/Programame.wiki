@@ -1,4 +1,4 @@
-# Reglamento
+## Normas
 
 Inscripción por equipos, uno por centro con un máximo de **tres componentes**. 
 
